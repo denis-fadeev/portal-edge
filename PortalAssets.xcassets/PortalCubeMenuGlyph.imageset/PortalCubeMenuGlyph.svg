@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 472 472" width="23" height="23">
+  <title>Companion Cube emblem</title>
+  <g fill="#000" transform="translate(256 256)">
+    <g id="corner-plates">
+      <path d="M-182-234H-94L-68-208V-128.066A145 145 0 0 0-128.066-68H-212L-234-90V-182Z"/>
+      <path transform="rotate(90)" d="M-182-234H-94L-68-208V-128.066A145 145 0 0 0-128.066-68H-212L-234-90V-182Z"/>
+      <path transform="rotate(180)" d="M-182-234H-94L-68-208V-128.066A145 145 0 0 0-128.066-68H-212L-234-90V-182Z"/>
+      <path transform="rotate(270)" d="M-182-234H-94L-68-208V-128.066A145 145 0 0 0-128.066-68H-212L-234-90V-182Z"/>
+    </g>
+    <g id="side-plates">
+      <path d="M-49-210H49V-147.374L40-139.374A145 145 0 0 0-40-139.374L-49-147.374Z"/>
+      <path transform="rotate(90)" d="M-49-210H49V-147.374L40-139.374A145 145 0 0 0-40-139.374L-49-147.374Z"/>
+      <path transform="rotate(180)" d="M-49-210H49V-147.374L40-139.374A145 145 0 0 0-40-139.374L-49-147.374Z"/>
+      <path transform="rotate(270)" d="M-49-210H49V-147.374L40-139.374A145 145 0 0 0-40-139.374L-49-147.374Z"/>
+    </g>
+    <g id="ring">
+      <path d="M17-121.820A123 123 0 0 1 121.820-17H100.573A102 102 0 0 0 17-100.573Z"/>
+      <path transform="rotate(90)" d="M17-121.820A123 123 0 0 1 121.820-17H100.573A102 102 0 0 0 17-100.573Z"/>
+      <path transform="rotate(180)" d="M17-121.820A123 123 0 0 1 121.820-17H100.573A102 102 0 0 0 17-100.573Z"/>
+      <path transform="rotate(270)" d="M17-121.820A123 123 0 0 1 121.820-17H100.573A102 102 0 0 0 17-100.573Z"/>
+    </g>
+    <g id="ticks">
+      <rect x="-8" y="-131" width="16" height="50"/>
+      <rect x="81" y="-8" width="50" height="16"/>
+      <rect x="-8" y="81" width="16" height="50"/>
+      <rect x="-131" y="-8" width="50" height="16"/>
+    </g>
+    <path id="heart-medallion" fill-rule="evenodd" d="
+      M0-68A68 68 0 1 1 0 68A68 68 0 1 1 0-68Z
+      M0-17
+      C-6-28-14-32-23-32
+      C-36-32-45-22-45-9
+      C-45 11-20 22 0 41
+      C20 22 45 11 45-9
+      C45-22 36-32 23-32
+      C14-32 6-28 0-17Z"/>
+  </g>
+</svg>

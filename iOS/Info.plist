@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>LSSupportsOpeningDocumentsInPlace</key>
+    <true/>
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>$(PORTAL_BUNDLE_ID).receive</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>portal-edge</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_portal-edge._tcp</string>
+        <string>_portal-cube._tcp</string>
+    </array>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Portal finds your Mac and nearby iPhones on the local network to transfer files and sync portal effects.</string>
+    <key>PortalWebPushSetupURL</key>
+    <string>$(PORTAL_WEB_PUSH_SETUP_URL)</string>
+    <key>PortalShareAccessGroup</key>
+    <string>$(DEVELOPMENT_TEAM).$(PORTAL_BUNDLE_ID).transfer</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Portal uses the camera to take photos you can send to your Mac.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Portal shows your photos and videos so you can send the ones you choose to your Mac.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Portal saves photos you take and the images and videos you send from your Mac to Photos.</string>
+</dict>
+</plist>

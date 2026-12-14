@@ -1,0 +1,10 @@
+/Portal Edge.app/
+xcuserdata/
+/.build-ios/
+
+.DS_Store
+DerivedData/
+*.mobileprovision
+*.p12
+*.p8
+.env*

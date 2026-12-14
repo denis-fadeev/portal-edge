@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <script>
+    if (new URLSearchParams(location.search).has("receive")) {
+      document.documentElement.classList.add("receive-page");
+    }
+  </script>
+  <title>Portal</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./portal-icon.png">
+  <link rel="icon" type="image/png" href="./portal-icon.png">
+  <link rel="stylesheet" href="./style.css?v=10">
+  <script type="module" src="./app.js?v=8"></script>
+</head>
+<body>
+  <main class="screen" id="receive" hidden>
+    <div class="actions">
+      <button id="open-receiver" type="button" hidden>Open Portal</button>
+    </div>
+  </main>
+  <main class="screen" id="setup" hidden>
+    <img class="app-icon" src="./portal-icon.png" width="64" height="64" alt="">
+    <h1 id="setup-title">Notifications</h1>
+    <p id="setup-description">Get notified when you send files from your Mac.</p>
+    <div class="actions">
+      <ol id="install" hidden>
+        <li>If needed, tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.</li>
+        <li>Open <strong>Portal</strong> from your Home Screen.</li>
+      </ol>
+      <p id="status" role="status"></p>
+      <button id="allow" type="button" hidden>Allow Notifications</button>
+      <div id="subscription" hidden>
+        <button id="connect" type="button" hidden>Open Portal</button>
+        <button id="disconnect" type="button">Turn Off Notifications</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

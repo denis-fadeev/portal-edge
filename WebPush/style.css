@@ -1,0 +1,86 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.5 system-ui, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+[hidden] { display: none !important; }
+
+body { margin: 0; }
+
+.screen {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 30rem;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: auto;
+  padding: max(3.5rem, env(safe-area-inset-top))
+    calc(1.5rem + env(safe-area-inset-right))
+    calc(1.25rem + env(safe-area-inset-bottom))
+    calc(1.5rem + env(safe-area-inset-left));
+  text-align: center;
+}
+
+.app-icon {
+  display: block;
+  border-radius: 14px;
+}
+
+h1 {
+  margin: .8rem 0 .25rem;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
+p { margin: 0 0 1.25rem; color: #aeaeb2; }
+
+#install {
+  margin: 0;
+  padding: .85rem 1rem .85rem 2.25rem;
+  border-radius: 1rem;
+  background: #1c1c1e;
+  color: #aeaeb2;
+  text-align: start;
+}
+
+#install li { padding-inline-start: .35rem; }
+#install li + li { margin-top: .55rem; }
+
+h1, p, li { text-wrap: pretty; }
+
+.actions {
+  width: min(100%, 22rem);
+  margin-top: auto;
+}
+
+#setup .actions { width: 100%; }
+
+button {
+  appearance: none;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: .6rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(#00d1ff, #00b0ff);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled { opacity: .55; cursor: default; }
+
+#connect:not([hidden]) + #disconnect { margin-top: .5rem; }
+
+#disconnect { background: transparent; }
+
+#status:empty { display: none; }
